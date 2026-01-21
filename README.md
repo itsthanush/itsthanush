@@ -45,16 +45,9 @@
 
 ---
 
-## 💬 Ask Me About
-- Java basics & logic building  
-- Exam-oriented CS concepts  
-- How to avoid wasting time on useless tutorials
-
----
-
 ## 📫 Contact
-- GitHub: https://github.com/YOUR_USERNAME  
-- Email: YOUR_EMAIL_ID
+- GitHub: https://github.com/itsthanush
+- Email: gurramthaush1963@gmail.com
 
 ---
 
